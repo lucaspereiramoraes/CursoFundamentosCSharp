@@ -1,0 +1,28 @@
+# Build outputs
+**/bin/
+**/obj/
+
+# Visual Studio and Visual Studio Code
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Generated build files
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# Operating system files
+.DS_Store
+Thumbs.db

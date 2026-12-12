@@ -1,0 +1,1 @@
+[{"Id":1,"Nome":"Lucas Moraes","DataNascimento":"1995-09-04","CadastradoEm":"2026-12-12T09:56:00.822823-03:00","Desconto":10}]

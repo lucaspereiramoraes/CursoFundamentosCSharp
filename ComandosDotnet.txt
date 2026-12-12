@@ -1,0 +1,20 @@
+Comandos dotnet
+
+
+
+Criando uma Solution = dotnet new sln -n NomeDaSolution
+
+
+Criando um projeto = new console -n NomeDoProjeto -f net11.0 (ou o mais atual)
+
+
+Adicionando o projeto a solução = dotnet sln NomeDaSolution.sln add NomeDoProjeto
+
+
+Compilando um projeto = dotnet build
+
+
+Limpando arquivos gerados em tempo de compilação = dotnet clean
+
+
+Executando um projeto = dotnet run --Project NomeDoProjeto ou dotnet run (dentro da pasta do projeto)
